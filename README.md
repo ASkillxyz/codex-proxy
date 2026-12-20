@@ -1250,16 +1250,6 @@ Codex Proxy 最初只是一个个人自用项目，一路走来收获了超乎�
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=icebear0828/codex-proxy&type=Date)](https://star-history.dera.page/#icebear0828/codex-proxy&Date)
 
-## 📄 许可协议
-
-本项目采用 **非商业许可 (Non-Commercial)**：
-
-- **允许**：个人学习、研究、自用部署
-
-- **禁止**：任何形式的商业用途，包括但不限于出售、转售、收费代理、商业产品集成
-
-本项目与 OpenAI 无关联。使用者需自行承担风险并遵守 OpenAI 的服务条款。
-
 ---
 
 <div align="center">
